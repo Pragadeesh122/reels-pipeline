@@ -1,4 +1,4 @@
-import json, os, subprocess, time, base64, urllib.request
+import json, os, subprocess, time, base64, urllib.request, urllib.parse
 
 S = "/opt/data/profiles/pragadeesh/cache/scratch"
 OUT = S + "/out20"
@@ -97,7 +97,7 @@ while qi < len(queue) or running:
             log("poll err", key, str(e)[:80]); continue
         if j.get("status") == "completed":
             try:
-                raw = urllib.request.urlopen(B + "/v1/videos/" + jid + "/content", timeout=180).read()
+                raw = urllib.request.urlopen(B + "/v1/videos/" + urllib.parse.quote(jid, safe="") + "/content", timeout=240).read()
                 out = f"{OUT}/{rid}_{k}_cont.mp4"
                 open(out,"wb").write(raw)
                 if dur(out) > 1.5:
