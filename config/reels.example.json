@@ -1,0 +1,373 @@
+{
+ "meta": {
+  "batch": "batch20",
+  "system": "v2",
+  "fps": 30,
+  "size": "704x1280",
+  "xfade": 0.4,
+  "vo_pad": 0.7,
+  "sent_gap": 0.35
+ },
+ "reels": [
+  {
+   "id": "demon_core",
+   "title": "The Demon Core",
+   "voice": "am_michael",
+   "anchor": "photorealistic cinematic film still, cold wartime-lab palette of steel grey and deep amber, hard single-source light, subtle 35mm film grain",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A softball-sized polished plutonium sphere resting on a brass stand in a dark 1940s laboratory, a blue-white flash blooming from it, scientists' shadows recoiling on the wall, slow push-in from wide to medium on the core, single overhead lamp flare, low ominous hum and distant radio static",
+     "n": "A softball of plutonium. One slipped screwdriver. Two brilliant men dead within nine months."
+    },
+    {
+     "k": "i",
+     "p": "Close-up of a heavy tungsten-carbide brick being stacked by gloved hands around a dull metal sphere, lab bench with a geiger counter mid-click, 1945 instruments, hard top light",
+     "n": "In 1945, physicist Harry Daghlian dropped a tungsten brick onto the core. It flashed blue-white. He died twenty-five days later."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Extreme close-up of a flathead screwdriver wedged between two beryllium hemispheres around a metal core, the blade trembling in a man's hand, the gap widening a fraction, locked macro shot with a subtle drift, tense silence and faint clicks of metal",
+     "n": "A year later, Louis Slotin played the same game with a screwdriver instead of safety tools. So why did nobody stop him?"
+    },
+    {
+     "k": "i",
+     "p": "1946 hospital ward with flowers on a bedside table and a blurred figure behind glass, radiation warning stencil near the door, melancholy amber light",
+     "n": "The screwdriver slipped. Slotin flung the shell clear, saving seven colleagues in the room. He died nine days later."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "Molten metal poured into an ingot mould in a dark foundry, glowing orange liquid against black steel, slow tilt up from the pour to the soot-black ceiling, hiss and roar of molten metal",
+     "n": "The army melted the core down, and the twin accidents were filed away. But the story kept burning, starting with a sphere of"
+    }
+   ]
+  },
+  {
+   "id": "yoro_fish",
+   "title": "The Town That Catches Dinner From The Sky",
+   "voice": "af_heart",
+   "anchor": "vibrant documentary realism, saturated tropical greens and bright fish-silver, soft humid haze, sunlit wet-street light",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "Hundreds of small silver fish raining onto wet cobblestones in a hilltown at dusk, villagers running out with baskets and pots, camera tracking low along the stones as fish land and splash, excited shouts and patter of rain",
+     "n": "Every May, one mountain town's dinner falls from the sky. For over a century, it has never missed."
+    },
+    {
+     "k": "i",
+     "p": "Wide view of a cloud-wrapped valley town in northern Honduras, one dramatic storm cell parked directly overhead with silver streaks falling, afternoon light breaking through",
+     "n": "Hundreds of small silver fish carpet the streets of Yoro, Honduras, after the great storms arrive. Locals scoop them up and cook them for supper."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Close-up of a child lifting a wriggling silver fish from a puddle, the fish's smooth eyeless head visible, child's face slowly confusing, handheld camera at child height, storm drips fading into quiet",
+     "n": "But these fish have no eyes. And no river near the town holds them. So where do they come from?"
+    },
+    {
+     "k": "i",
+     "p": "Cross-section view of a limestone cave system with an underground stream, pale blind fish drifting in the water, faint mineral glow, geological illustration realism",
+     "n": "A National Geographic team blamed floodwater pushing blind cave fish up from underground rivers. Yet locals insist they heard fish striking rooftops."
+    },
+    {
+     "k": "v",
+     "sfx": "whoosh",
+     "p": "High wide shot over the town at golden hour as a fresh towering storm builds over the mountains, camera slow pullback and rise, wind rising in the grass",
+     "n": "The storms still arrive every year, and the baskets still wait below. Somewhere out there, dinner is falling from a"
+    }
+   ]
+  },
+  {
+   "id": "baarle",
+   "title": "The Village Where Borders Broke",
+   "voice": "am_michael",
+   "anchor": "storybook realism with warm brick reds and canal greens, painted white line accents, soft Dutch overcast light",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A cozy old European cafe interior with a painted white line crossing the floor and continuing up the bar, patrons seated on both sides, camera tracking along the line across the floor, low chatter and clinking cups",
+     "n": "In one village, your kitchen can sit in a different country. Nobody seems to mind."
+    },
+    {
+     "k": "i",
+     "p": "Overhead view of a quiet Dutch village street where a white painted border line snakes between houses and across a shop awning, tiny Belgian and Dutch flags, overcast soft light",
+     "n": "Baarle contains twenty-two pieces of Belgium buried inside the Netherlands, and inside seven of those sit little islands of the Netherlands again."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Close-up of an old house front door split by a painted white line, two brass house-number plates side by side, a doormat straddling both countries, slow lateral drift on the door, creak of the hinge at the end",
+     "n": "One house wears two numbers because the border bisects its front door. So which country does the family belong to?"
+    },
+    {
+     "k": "i",
+     "p": "Interior of a home where a dinner table sits half on each side of a painted floor line, family laughing over coffee, warm interior light against a cold window",
+     "n": "Nationality follows the front door, so a kitchen can pay taxes to one king while the bedroom pays another. The line dates from 1198."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "Night shot of the painted white line glowing under a streetlamp, a bicycle leaning across it on wet cobbles, very slow push-in along the line, quiet night ambience and a distant bicycle bell",
+     "n": "Medieval lords drew lazy lines on maps, and eight centuries later a village still drinks its morning coffee in two countries, at the"
+    }
+   ]
+  },
+  {
+   "id": "woolpit",
+   "title": "The Green Children Of Woolpit",
+   "voice": "af_heart",
+   "anchor": "illuminated-manuscript painting style, moss greens and parchment ochres, candlelight glow, faint woodcut texture",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "Two pale green-tinged children standing in a wheat field at dawn beside a deep timbered wolf pit, cloth too fine for peasants, wheat bending in wind, slow lateral track past them, birdsong falling silent",
+     "n": "Two children walked out of a wolf pit. Their skin was green, and their words belonged to no known language."
+    },
+    {
+     "k": "i",
+     "p": "A great hall where two green-faced children weep at a long table heaped with bread and roasted meat they refuse to touch, one peasant woman offering a bowl of raw broad beans, candlelight",
+     "n": "They refused every offered meal, crying, until someone brought raw broad beans still on the stalk. Then they ate desperately."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Close-up of a green-tinged child's hand clutching a bean pod, veins faintly visible, blurred villagers whispering behind, shallow-focus drift toward their faces, low murmur of voices",
+     "n": "The boy fell sick and died. The girl's color faded, she learned English, and married. But where had they come from?"
+    },
+    {
+     "k": "i",
+     "p": "A monastic scriptorium at night, a hooded chronicler writing on vellum by candlelight, quill and inkpot, shelves of ledgers, the words Land of Saint Martin faintly legible on the page",
+     "n": "Two serious monks wrote the story down, decades apart, nearly agreeing on every detail. The children called their home the Land of Saint Martin, beneath the earth."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "A modern female archaeologist in a high-visibility vest and work gloves kneeling on a foam pad in a dig trench, a handled steel pointing trowel and a soft hand brush lifting soil from a fragment of strange woven cloth, site grid string, labels and a bucket at the trench edge, golden evening light over the Suffolk field, camera slowly pulling back, modern documentary look, no candles, no open flame",
+     "n": "The sober theory: Flemish orphans, starvation, and a blood disorder that greens the skin. Yet the strangest question remains, and it begins with two children and their"
+    }
+   ]
+  },
+  {
+   "id": "blood_falls",
+   "title": "The Glacier That Bleeds",
+   "voice": "am_michael",
+   "anchor": "cold cyan-white Antarctic palette with dramatic rust-red accents, thin blue haze, epic stark natural light",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A rust-red stain bleeding down the face of a colossal blue-white glacier wall, slow tilt up the ice from the red seep to the summit ridge, hollow wind moaning across ice",
+     "n": "Antarctica has a glacier that bleeds. Explorers found it in 1911, and nobody could explain the blood for a century."
+    },
+    {
+     "k": "i",
+     "p": "1911 expedition style, three explorers in heavy wool coats staring up at the red-streaked ice wall, early sepia photography tones, driving spindrift",
+     "n": "Scientists first blamed red algae. The seep oozed from a crack in the glacier wall, twice as salty as the sea."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Macro journey through translucent blue glacial ice, trapped bubbles and faint red filaments threading through crystal, drifting camera inside the glacier, deep resonant pops of bursting bubbles",
+     "n": "Then in 2009 a geologist sampled the blood. It harbored microbes living with no sunlight, no oxygen, and no visitors for two million years."
+    },
+    {
+     "k": "i",
+     "p": "Dark subglacial sea under kilometers of ice, microbial mats around rocky sediment vents, ghostly faint mineral glow, scientific concept-art realism",
+     "n": "An ancient ocean, sealed under the advancing ice sheet, its life adapted to breathe iron and sulfur instead of air."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "Iron-rich red water hitting thin polar air and blooming into color in slow motion against white ice, low static camera near the seep, wind returning over the glacier",
+     "n": "The red is simply rusting iron meeting daylight, the blood of a lost sea waiting under the ice, still"
+    }
+   ]
+  },
+  {
+   "id": "azorian",
+   "title": "The CIA's Billionaire Cover Story",
+   "voice": "am_michael",
+   "anchor": "1970s declassified-reel look, faded Kodak tones with grain, blueprint-cyan accents, sodium-lamp highlights",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A colossal drilling ship on a heaving grey Pacific at dawn seen from the waterline, spray on the lens, sweeping tilt up its derrick tower, diesel thrum and wave slap",
+     "n": "The deepest heist in history ran under the biggest cover story ever. A billionaire's mining ship was not mining."
+    },
+    {
+     "k": "i",
+     "p": "Classified blueprint of a giant claw mechanism spread on a desk under a green-shaded banker lamp beside a coffee cup, blueprint lines crisp in cyan and white, papers stacked angled away from camera so any lettering stays unreadable and out of focus at frame edge, shallow depth of field, 1970s declassified-reel props, no close-up text",
+     "n": "In 1968 a Soviet nuclear submarine sank with ninety-eight men. The CIA built a claw to steal it back from three miles down."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "A monstrous steel capture vehicle descending through black water lit by work lamps, marine snow drifting past, camera riding down beside it, hydraulic groans and slow sonar pings",
+     "n": "Billionaire Howard Hughes lent his name and his ship as the cover. Nobody dared inspect his mining operation. Then the claw began to fail."
+    },
+    {
+     "k": "i",
+     "p": "Black-and-white 1974 press-style photo, sailors crowding the ship hangar around the sawn-forward bow section of a Soviet submarine dripping in the cradle, awe on their faces",
+     "n": "Two-thirds of the wreck fell back to the seabed with the missiles and codebooks. They recovered a thirty-eight-foot bow, two torpedoes, and six bodies."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "A formal naval burial at sea at dusk, draped caskets and folded flags on deck, camera slow push toward the black horizon over the rail, solemn horn blast and slapping water",
+     "n": "The six sailors got filmed military honors, and the cover held six full years. The secret started when a sunken submarine went"
+    }
+   ]
+  },
+  {
+   "id": "phantom_time",
+   "title": "The 297 Years That Never Happened",
+   "voice": "af_heart",
+   "anchor": "medieval tapestry texture meets neon conspiracy-theory board, parchment tones with magenta red-string accents, moody desk light",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A huge antique parchment calendar burning edge to edge in slow motion, roman numerals curling into ash, camera pushing through the flame line into darkness, crackle and a deep ticking clock",
+     "n": "What if nearly three hundred years of history never happened? A German writer swore they didn't."
+    },
+    {
+     "k": "i",
+     "p": "Corkboard covered with medieval charters and red string linking portraits of a crowned emperor and a pope, detective-noir desk lamp, pins and index cards",
+     "n": "Heribert Illig claimed emperors and popes forged the years 614 to 911 so their own reigns would land on the glorious year 1000."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Rows of towering gothic cathedral arches flickering like a failing projector reel, lateral dolly along the columns, film-projector clatter over a low drone",
+     "n": "His clues looked damning: buildings too advanced, too few authentic relics, and a calendar that skipped ten days on contact. But one thread should unravel it all. Why?"
+    },
+    {
+     "k": "i",
+     "p": "Split composition, tree-ring core sample glowing under lab magnification beside an ancient Chinese astronomer sketching a lunar eclipse on silk, warm lamplight and starfield",
+     "n": "Tree rings, recorded eclipses, and Tang dynasty Chinese chronicles all run straight through the vanished centuries. Dead people, it turns out, leave receipts."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "Close-up of a man winding an ornate pocket watch while squinting at a wall calendar, camera tilting up to his slow doubtful smile, single loud watch click",
+     "n": "Experts say the phantom centuries are pure make-believe. Still, you are checking your calendar right now, because time feels"
+    }
+   ]
+  },
+  {
+   "id": "gobekli",
+   "title": "The Temple Built Before Farming",
+   "voice": "am_michael",
+   "anchor": "sun-baked Anatolian stone palette, golden dusty light, prehistoric grit, epic scale, documentary realism",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "Colossal T-shaped megalith pillars rising from a hilltop excavation at sunrise, dust motes in the gold light, camera gliding low between the pillars toward the tallest, wind and faint echo of stone hammering",
+     "n": "Stonehenge is old. Someone carved this one six thousand years earlier. With stone tools. And without kings."
+    },
+    {
+     "k": "i",
+     "p": "An archaeologist in 1994 kneeling on a windswept Turkish hilltop brushing dirt from flint shards, survey map in hand, harsh clean midday sun",
+     "n": "In 1994 an archaeologist brushed off a rubble mound the locals called Potbelly Hill. The carbon date read eleven thousand five hundred years old."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Night scene lit by torches, weathered hands chipping a fox relief into a limestone pillar with a copper chisel and stone hammer, stone chips and pale dust falling, warm flickering light on the carving, camera slow push-in, absolutely no power tools, no modern objects, no wristwatch, nothing spinning, 1970s archaeological reconstruction film look",
+     "n": "Its builders had no farms, no pottery, and no king. Just hungry nomads who should have been busy surviving. So how?"
+    },
+    {
+     "k": "i",
+     "p": "Epic reconstruction of hundreds of hunter-gatherers hauling a twenty-tonne T-pillar on timber sledges with ropes, dust, sweat, dawn light over Anatolian plains",
+     "n": "They gathered from hundreds of miles away, raised twenty-ton pillars, then deliberately buried their temple under a mountain of dirt."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "Camera rising over the pillar excavation at dusk toward a blazing starfield, the stone circles shrinking below, wind swell and a faint distant drumming",
+     "n": "Archaeologists still argue why it was built, and who ordered it buried. It all began on a humble hill the locals simply called"
+    }
+   ]
+  },
+  {
+   "id": "rat_king",
+   "title": "The Rat King Is Real",
+   "voice": "am_michael",
+   "anchor": "cabinet-of-curiosities chiaroscuro, brass and glass museum tones, single candle-lamp source, deep velvet shadows",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A dim museum storeroom where a swinging brass lantern reveals a preserved ball of knotted rat tails in a glass case, camera creeping toward the specimen, floorboard creaks and a dry skittering rustle",
+     "n": "Twelve rats. One knot. And a museum full of them. The rat king is real."
+    },
+    {
+     "k": "i",
+     "p": "Antique engraving style, nineteenth-century German villagers holding aloft a cluster of soot-black rats fused by their tails, candlelit timber barn, horrified faces",
+     "n": "First recorded in 1728, the largest specimen holds thirty-two rats found in a German chimney, soot-blackened, claws still sharp."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "Two young rats asleep in a nest, tails weaving together between them, camera pushing in slowly as the tangle tightens, a low heartbeat pulse growing louder",
+     "n": "Rat tails are too smooth to knot themselves, scientists say. So what binds them? That part is still unsolved."
+    },
+    {
+     "k": "i",
+     "p": "Modern laboratory, a preserved five-rat specimen in a jar labeled Estonia 2021, gloved hands adjusting a microscope over matted clay-caked fur, clinical light against dark bench",
+     "n": "A 2007 survey logged fifty-eight credible cases. In 2021 a researcher found a living one, five rats welded by clay and manure."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "Final museum shot, an accession-number tag in close focus in front of the blurred glass case, the lantern swinging as light drains away, a lock clicking shut",
+     "n": "Nobody can say what ties the knot. The lanterns go dark, and one question keeps scurrying back. What happens when the rats"
+    }
+   ]
+  },
+  {
+   "id": "ourang_medan",
+   "title": "The Ghost Ship That Never Existed",
+   "voice": "am_michael",
+   "anchor": "film-noir maritime palette, ink-black seas, rust and sodium light, 1930s newsreel grain",
+   "shots": [
+    {
+     "k": "v",
+     "sfx": "impact",
+     "p": "A freighter sitting dead-still on a flat black tropical sea at dawn, no movement on deck, camera closing slowly through low mist toward the bridge, dead air with creaking ropes and a lone drip",
+     "n": "An entire crew lay dead on a ship at sea. Not a scratch on any of them. And the ship may never have existed."
+    },
+    {
+     "k": "i",
+     "p": "A 1930s radio shack at night, a morse key mid-tap, paper tape spilling with the letters SOS, a young radio operator frozen mid-transcription under a warm lamp",
+     "n": "A distress call crackled across the Malacca Strait: all officers dead, captain included. After a pause came two final words. I die."
+    },
+    {
+     "k": "v",
+     "sfx": "riser",
+     "p": "A boarding party stepping over the rail onto the empty deck and crossing toward the bridge where stiff figures sprawl without wounds, faces frozen upward, steady follow cam behind their boots, silence with creaking rigging and wind whine",
+     "n": "Rescuers climbed aboard into a massacre without blood. Every man stared at the sun, jaws slack, faces locked in terror. What kills a crew without a mark?"
+    },
+    {
+     "k": "i",
+     "p": "Ship hold interior, dented unmarked cargo drums weeping oily streaks in torchlight, condensation, claustrophobic shadows",
+     "n": "Theories run from leaking carbon monoxide to nerve gas in the cargo. Then the ship caught fire and sank, taking its papers down."
+    },
+    {
+     "k": "v",
+     "sfx": "boom",
+     "p": "The burning wreck sliding under a black sea at night, flames reflecting and gutting out on the water, camera drifting back to reveal an empty ocean, roar fading to hollow silence",
+     "n": "No registry, no port of call, no name in Lloyd's books. A ghost ship in every sense, which was maybe never"
+    }
+   ]
+  }
+ ]
+}

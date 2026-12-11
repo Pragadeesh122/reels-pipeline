@@ -1,0 +1,12 @@
+out*/
+assets/
+*_state.json
+*_built.json
+continue_needed.json
+*.log
+.litellm_key
+*.mp4
+*.mp3
+*.wav
+*.jpg
+__pycache__/
